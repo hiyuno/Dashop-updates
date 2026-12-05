@@ -1045,5 +1045,18 @@
         type="application/octet-stream" />
     </item>
 
+    <item>
+      <title>Dashop 1.0.81</title>
+      <pubDate>Sat, 05 Dec 2026 16:24:13 +0000</pubDate>
+      <sparkle:version>80</sparkle:version>
+      <sparkle:shortVersionString>1.0.81</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/hiyuno/Dashop-updates/releases/download/v1.0.81/Dashop-1.0.81.dmg"
+        sparkle:edSignature="8lEOWg+MrxNmHTSv9DryW9uHwCYGiBnAclDNtDukj99Fih8DSFRn8gX48wqYmCjQsC2qn8gVfChU64IeDgIODA=="
+        length="7893869"
+        type="application/octet-stream" />
+    </item>
+
   </channel>
 </rss>
